@@ -1,0 +1,22 @@
+{
+    "bangalore": [
+        {
+            "vehicle_id": "2001",
+            "model": "ola s1 pro",
+            "battery_percentage": 85,
+            "maintenance_status": "Available",
+            "rental_price": 0.0,
+            "vehicle_type": "ElectricScooter",
+            "extra": 120
+        },
+        {
+            "vehicle_id": "1001",
+            "model": "tesla odel 3",
+            "battery_percentage": 90,
+            "maintenance_status": "Available",
+            "rental_price": 0.0,
+            "vehicle_type": "ElectricCar",
+            "extra": 5
+        }
+    ]
+}
